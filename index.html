@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Directorio Ecommerce · Sensey Market</title>
+  <meta name="description" content="Ficha profesional de Sheila Montero Alende, responsable de Sensey Market, ecommerce orientado a productos prácticos para el día a día." />
+
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --ink:#1f2937;
+      --muted:#6b7280;
+      --brand:#4c1d95;
+      --brand-light:#ede9fe;
+      --line:#e5e7eb;
+      --radius:16px;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    }
+
+    a{
+      color:var(--brand);
+      text-decoration:none;
+    }
+
+    a:hover{
+      text-decoration:underline;
+    }
+
+    header{
+      padding:3rem 1rem 1.5rem;
+      text-align:center;
+      background:linear-gradient(180deg,#fff,rgba(255,255,255,0));
+    }
+
+    .container{
+      max-width:900px;
+      margin:0 auto;
+      padding:0 1rem 3rem;
+    }
+
+    h1{
+      font-size:clamp(1.8rem,3vw,2.5rem);
+      margin:.2rem 0;
+      color:var(--brand);
+    }
+
+    .lead{
+      color:var(--muted);
+      margin:.5rem 0 0;
+      font-size:1rem;
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-left:6px solid var(--brand);
+      border-radius:var(--radius);
+      padding:1.6rem;
+      box-shadow:0 14px 36px rgba(2,6,23,.07);
+    }
+
+    .title{
+      display:flex;
+      align-items:center;
+      gap:1rem;
+      margin-bottom:1rem;
+    }
+
+    .avatar{
+      width:54px;
+      height:54px;
+      border-radius:14px;
+      background:var(--brand-light);
+      display:grid;
+      place-items:center;
+      font-size:26px;
+      flex:0 0 auto;
+    }
+
+    .title strong{
+      font-size:1.35rem;
+      color:var(--brand);
+    }
+
+    .meta{
+      color:var(--muted);
+      font-size:.95rem;
+      margin-top:.2rem;
+    }
+
+    .description{
+      line-height:1.65;
+      margin:1rem 0 1.4rem;
+    }
+
+    .section-title{
+      font-size:1.1rem;
+      margin:1.4rem 0 .8rem;
+      color:var(--brand);
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:1rem;
+      margin-bottom:1.2rem;
+    }
+
+    .service{
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:1rem;
+      background:#fff;
+    }
+
+    .service strong{
+      display:block;
+      margin-bottom:.4rem;
+      color:#111827;
+    }
+
+    .service p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.5;
+      font-size:.95rem;
+    }
+
+    .row{
+      display:flex;
+      gap:.75rem;
+      padding:.65rem 0;
+      border-top:1px dashed var(--line);
+    }
+
+    .label{
+      width:100px;
+      color:var(--muted);
+      flex:0 0 auto;
+    }
+
+    .value{
+      flex:1;
+      font-weight:500;
+    }
+
+    .actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:.7rem;
+      margin-top:1.2rem;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:.45rem;
+      padding:.7rem 1rem;
+      border-radius:10px;
+      border:1px solid var(--line);
+      background:#fff;
+      font-weight:700;
+    }
+
+    .btn.primary{
+      background:var(--brand);
+      color:#fff;
+      border-color:var(--brand);
+    }
+
+    .btn.primary:hover{
+      text-decoration:none;
+      opacity:.92;
+    }
+
+    footer{
+      text-align:center;
+      color:var(--muted);
+      padding:2rem 1rem;
+      font-size:.9rem;
+    }
+
+    @media(max-width:600px){
+      .card{
+        padding:1.2rem;
+      }
+
+      .title{
+        align-items:flex-start;
+      }
+
+      .row{
+        flex-direction:column;
+        gap:.2rem;
+      }
+
+      .label{
+        width:auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>Directorio Ecommerce</h1>
+      <p class="lead">Ficha profesional y datos de contacto de proyectos digitales.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card"
+      itemscope
+      itemtype="https://schema.org/Person"
+      data-name="Sheila Montero Alende"
+      data-project="Sensey Market"
+      data-activity="Ecommerce, tienda online, productos prácticos"
+      data-phone="600689888"
+      data-website="senseymarket.com">
+
+      <div class="title">
+        <div class="avatar" aria-hidden="true">🛒</div>
+        <div>
+          <strong itemprop="name">Sheila Montero Alende</strong>
+          <div class="meta">Responsable de Sensey Market · Ecommerce</div>
+        </div>
+      </div>
+
+      <p class="description" itemprop="description">
+        Sheila Montero Alende es la responsable de Sensey Market, un proyecto ecommerce orientado a la venta online de productos prácticos, funcionales y pensados para facilitar el día a día de sus clientes. La tienda apuesta por una experiencia de compra sencilla, clara y accesible.
+      </p>
+
+      <h2 class="section-title">Actividad principal</h2>
+
+      <div class="services">
+        <div class="service">
+          <strong>🛍️ Tienda online</strong>
+          <p>Venta digital de productos seleccionados para cubrir necesidades cotidianas de forma cómoda y accesible.</p>
+        </div>
+
+        <div class="service">
+          <strong>📦 Catálogo práctico</strong>
+          <p>Selección de artículos funcionales orientados al hogar, el bienestar y el uso diario.</p>
+        </div>
+
+        <div class="service">
+          <strong>💻 Comercio digital</strong>
+          <p>Proyecto enfocado en facilitar la compra online mediante una web sencilla y directa.</p>
+        </div>
+      </div>
+
+      <h2 class="section-title">Datos de contacto</h2>
+
+      <div class="row">
+        <div class="label">Proyecto</div>
+        <div class="value">Sensey Market</div>
+      </div>
+
+      <div class="row">
+        <div class="label">Teléfono</div>
+        <div class="value" itemprop="telephone">600 689 888</div>
+      </div>
+
+      <div class="row">
+        <div class="label">Web</div>
+        <div class="value">
+          <a href="https://www.senseymarket.com/" target="_blank" rel="noopener" itemprop="url">
+            www.senseymarket.com
+          </a>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="https://www.senseymarket.com/" target="_blank" rel="noopener">
+          Visitar web
+        </a>
+
+        <a class="btn" href="tel:+34600689888">
+          Llamar
+        </a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 Directorio Ecommerce · HTML + CSS puro
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sheila Montero Alende",
+    "telephone": "+34600689888",
+    "url": "https://www.senseymarket.com/",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Sensey Market",
+      "url": "https://www.senseymarket.com/"
+    },
+    "description": "Responsable de Sensey Market, ecommerce orientado a productos prácticos y funcionales para el día a día."
+  }
+  </script>
+</body>
+</html>
